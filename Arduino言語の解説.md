@@ -159,7 +159,7 @@ if(value <= 500) {
 
 鳴らし続ける時間を指定しなかった場合、 `noTone` が実行されるまで音が鳴り続けます
 
-時間を指定した場合、 [`delay`](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E8%A7%A3%E8%AA%AC) と違い、
+時間を指定した場合、 [`delay`](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E8%A7%A3%E8%AA%AC#delay) と違い、
 プログラムは停止しません
 
 また、31Hz以下の周波数は生成できません
