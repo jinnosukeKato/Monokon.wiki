@@ -7,4 +7,5 @@ Pagesより各ページに移動できます
 また検索も可能です
 
 **大会概要など、公式情報を必ず確認してください**
+
 ものコン全国大会公式サイトは[こちら](http://zenkoukyo.or.jp/index_contest/mono_index/)
