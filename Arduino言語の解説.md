@@ -36,3 +36,22 @@ for(int i : output_pins) {
     pinMode(i, OUTPUT);
 }
 ```
+
+## [digitalWrite](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/)
+
+`digitalWrite` 関数はピンに対してデジタル出力(LOW, HIGH)を行う関数です
+
+各パーツを動作させる際に必ず使用する、基礎的な関数です
+
+### サンプルコード
+
+```c++
+digitalWrite(<ピン番号>, <HIGHもしくはLOW>);
+
+// 5番ピンを使用したクロック動作
+int clock_pin = 5;
+
+digitalWrite(clock_pin, HIGH);
+delay(5);
+digitalWrite(clock_pin, LOW);
+```
