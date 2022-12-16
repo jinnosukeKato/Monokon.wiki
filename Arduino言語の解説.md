@@ -174,6 +174,18 @@ tone(<ピン番号>, <周波数>, <時間(ミリ秒)); // 時間を指定する�
 tone(4, 440, 3000);
 ```
 
+## [noTone](https://www.arduino.cc/reference/en/language/functions/advanced-io/notone)
+
+[tone](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E8%A7%A3%E8%AA%AC#tone) で鳴らした音を消す関数です
+
+### 注意すべき点
+
+### サンプルコード
+
+```c++
+
+```
+
 ## [テンプレート]()
 
 ### 注意すべき点
