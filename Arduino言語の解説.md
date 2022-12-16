@@ -16,7 +16,7 @@ Arduino言語の実態はC++です
 
 ## [pinMode](https://www.arduino.cc/reference/en/language/functions/digital-io/pinmode/)
 
-指定したピンをインプットもしくはアウトプットとして設定する関数です
+指定したピンをインプットもしくはアウトプットとして設定します
 
 入力を読み取る場合(スイッチやセンサー)にはインプットを、出力を行う場合にはアウトプットを指定してください
 
@@ -41,7 +41,7 @@ for(int i : output_pins) {
 
 ## [digitalWrite](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalwrite/)
 
-ピンに対してデジタル出力(LOW, HIGH)を行う関数です
+ピンに対してデジタル出力(LOW, HIGH)を行います
 
 ### 注意すべき点
 
@@ -65,7 +65,7 @@ digitalWrite(clock_pin, LOW);
 
 ## [delay](https://www.arduino.cc/reference/en/language/functions/time/delay/)
 
-指定したミリ秒の間、プログラム全体の動作を停止させる関数です
+指定したミリ秒の間、プログラム全体の動作を停止させます
 
 ### 注意すべき点
 
@@ -76,7 +76,7 @@ digitalWrite(clock_pin, LOW);
 ### サンプルコード
 
 ```c++
-delay(<停止させたい秒数>);
+delay(<停止させたいミリ秒数>);
 
 // 4番に接続されたブザーを440Hzで1000ms鳴らす
 int buzzer_pin = 4;
@@ -85,6 +85,35 @@ int frequency = 440;
 tone(buzzer_pin, frequency);
 delay(1000);
 noTone(buzzer_pin);
+```
+
+## [digitalRead](https://www.arduino.cc/reference/en/language/functions/digital-io/digitalread/)
+
+指定したピンをデジタル値で読み取ります
+
+### 注意すべき点
+
+読み取った値は `HIGH`, `LOW` として返ってきますが、booleanに代入可能です
+
+入力基板によってプルアップ、プルダウンが違う場合があるので基盤を実際に確認をしてください
+
+### サンプルコード
+
+```c++
+digitalRead(<ピン番号>);
+
+// if文を使って22番ピンの値で分岐処理
+if(digitalRead(22) == HIGH) {
+    tone(4, 440, 1000);
+}
+
+// スマートな記法(動作は上と同じ)
+if(digitalRead(22)) {
+    tone(4, 440, 1000);
+}
+
+// 変数に値を代入
+boolean value = digitalRead(22);
 ```
 
 ## [テンプレート]()
