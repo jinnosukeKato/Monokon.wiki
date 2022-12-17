@@ -196,6 +196,11 @@ bool var = a == b;
 
 与えられた条件によって処理内容を変える文です
 
+条件は `bool` 型で与えられます  
+[比較演算子](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E6%AF%94%E8%BC%83%E6%BC%94%E7%AE%97%E5%AD%90) か 
+[論理演算子](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E8%AB%96%E7%90%86%E6%BC%94%E7%AE%97%E5%AD%90)
+を使用することがほとんどです
+
 `else if` 句によって一つ目の条件に合致しない場合、別の条件を与えて分岐させることもできます  
 `else if` 句は複数回連続して記述することが可能です
 
