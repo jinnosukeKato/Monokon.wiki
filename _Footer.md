@@ -1,6 +1,6 @@
 ***
 
-このwikiに記載された情報は最新であるとは限りません. 必ずArduinoの[公式リファレンス](https://www.arduino.cc/reference/en/)やものコンの大会要項を確認してください.
+**このwikiに記載された情報は最新であるとは限りません.** 必ずArduinoの[公式リファレンス](https://www.arduino.cc/reference/en/)やものコンの大会要項を確認してください.
 
 気になることがあれば気軽に質問してください.
 
