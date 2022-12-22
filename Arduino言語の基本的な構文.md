@@ -161,7 +161,7 @@ a = ++b; // a = 2, b = 2
 
 二つの値を**比較**することができる演算子です
 
-主に [`if` 文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87)
+主に [if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87)
 で使用します
 
 | 比較演算子 | 例     | 意味             | 
@@ -240,9 +240,9 @@ if (!(a < b)) {
 
 与えられた変数がどの値かによって処理を変える文です
 
-[`if` 文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87) 
+[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87) 
 と違う点は、 
-[`if` 文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87) 
+[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87) 
 は条件で分岐するのに対し、 `switch` 文 は一つの変数がどの値かという点のみで処理を分岐します
 
 `case` 句の後に分岐させる場合の定数を書きます
