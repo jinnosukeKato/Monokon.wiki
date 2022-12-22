@@ -82,3 +82,43 @@ int two_dim_array[4][5] = {
 ```
 
 二次元配列は [7セグメント](https://github.com/jinnosukeKato/Monokon/wiki/%E3%83%91%E3%83%BC%E3%83%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#7%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88) や、 [ステッピングモーター](https://github.com/jinnosukeKato/Monokon/wiki/%E3%83%91%E3%83%BC%E3%83%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E3%82%B9%E3%83%86%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC) の表示・回転パターンを表現するためによく使用します
+
+# for-each文
+
+for-each文は [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#for%E6%96%87) を拡張した構文です
+
+配列の要素をひとつづつ取り出して、その値を処理したいときに使用します
+
+```c++
+for(<配列の値型> <内部変数名>: <配列名>) {
+    // 処理
+}
+```
+
+通常の [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#for%E6%96%87) でそのような処理を記述する場合、以下の例のように、配列の長さを事前に知っている必要があります
+
+```c++
+int length = 5;
+int array[length] = {0, 1, 2, 3, 4};
+
+for(int i = 0; i < length; i++) {
+    // iがlengthを超えた場合バグが発生する
+    tone(4, array[i] * 100);
+    delay(1000);
+    noTone(4);
+}
+```
+
+上の例を for-each文を利用して記述した例を下に示します
+
+```c++
+int length = 5;
+// lengthはここしか使用しない
+int array[length] = {0, 1, 2, 3, 4};
+
+for(int i: array) {
+    tone(4, array[i] * 100);
+    delay(1000);
+    noTone(4);
+}
+```
