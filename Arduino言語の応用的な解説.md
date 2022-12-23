@@ -7,6 +7,18 @@ Arduino言語という表記でこのwikiでは統一していますが、Arduin
 Arduino IDEでプログラムをビルドすると、自動的に `Arduino.h` というヘッダファイルとリンクが行われます  
 この `Arduino.h` はArduinoを操作するための基本的なライブラリとなっていて、普段使う[digitalWrite](https://github.com/jinnosukeKato/Monokon/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E9%96%A2%E6%95%B0#digitalwrite)のような関数、HIGH、LOWなどの定数はこのライブラリに記述されています
 
+# HIGH, LOWの書き換え
+
+`HIGH`, `LOW` はぞれぞれArduinoライブラリ内で `1`, `0` と定義されているので、書き換えることができます
+
+```c++
+digitalWrite(5, HIGH);
+//     ↓
+digitalWrite(5, 1);
+```
+
+書き換えることで二次元配列などの可読性が上がる場合があります
+
 # 配列
 
 配列は、[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#%E5%A4%89%E6%95%B0)を連続的にしたものと考えてください
