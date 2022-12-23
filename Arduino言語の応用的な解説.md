@@ -19,6 +19,17 @@ digitalWrite(5, 1);
 
 書き換えることで二次元配列などの可読性が上がる場合があります
 
+# 定数
+
+定数とは、一度しか代入できない[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#%E5%A4%89%E6%95%B0)のことです
+
+例えば7セグメントの点灯パターンなど、プログラム実行中に書き換えることのない変数は、頭に `const` を付けることで、再代入を防ぐことができます
+
+```c++
+const int VAL = 0;
+VAL = 10; // 再代入のため、エラーが発生する
+```
+
 # 配列
 
 配列は、[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#%E5%A4%89%E6%95%B0)を連続的にしたものと考えてください
