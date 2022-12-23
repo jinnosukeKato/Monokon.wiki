@@ -5,7 +5,7 @@
 Arduino言語という表記でこのwikiでは統一していますが、Arduino言語の実態はC++言語です
 
 Arduino IDEでプログラムをビルドすると、自動的に `Arduino.h` というヘッダファイルとリンクが行われます  
-この `Arduino.h` はArduinoを操作するための基本的なライブラリとなっていて、普段使う[digitalWrite](https://github.com/jinnosukeKato/Monokon/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E9%96%A2%E6%95%B0#digitalwrite)のような関数、HIGH、LOWなどの定数はこのライブラリに記述されています
+この `Arduino.h` はArduinoを操作するための基本的なライブラリとなっていて、普段使う[digitalWrite](https://github.com/jinnosukeKato/Monokon/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E9%96%A2%E6%95%B0#digitalwrite)のような関数、`HIGH` 、`LOW` などの定数はこのライブラリに記述されています
 
 # HIGH, LOWの書き換え
 
