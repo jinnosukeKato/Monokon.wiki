@@ -20,7 +20,7 @@ void setup() {
 # [loop()](https://www.arduino.cc/reference/en/language/structure/sketch/loop/)
 
 この関数は 
-[`setup()`](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#setup) 
+[`setup()`](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#setup) 
 が呼び出された後に名前の通り**繰り返し**実行されます
 
 プログラムの主な処理内容はこの関数の中に記述します
@@ -161,7 +161,7 @@ a = ++b; // a = 2, b = 2
 
 二つの値を**比較**することができる演算子です
 
-主に [if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87)
+主に [if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#if%E6%96%87)
 で使用します
 
 | 比較演算子 | 例     | 意味             | 
@@ -205,8 +205,8 @@ bool var = a == b;
 与えられた条件によって処理内容を変える文です
 
 条件は `bool` 型で与えます
-[比較演算子](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E6%AF%94%E8%BC%83%E6%BC%94%E7%AE%97%E5%AD%90) か 
-[論理演算子](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E8%AB%96%E7%90%86%E6%BC%94%E7%AE%97%E5%AD%90)
+[比較演算子](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#%E6%AF%94%E8%BC%83%E6%BC%94%E7%AE%97%E5%AD%90) か 
+[論理演算子](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#%E8%AB%96%E7%90%86%E6%BC%94%E7%AE%97%E5%AD%90)
 を使用することがほとんどです
 
 `else if` 句によって一つ目の条件に合致しない場合、別の条件を与えて分岐させることもできます  
@@ -240,9 +240,9 @@ if (!(a < b)) {
 
 与えられた変数がどの値かによって処理を変える文です
 
-[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87) 
+[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#if%E6%96%87) 
 と違う点は、 
-[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E6%A7%8B%E6%96%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#if%E6%96%87) 
+[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#if%E6%96%87) 
 は条件で分岐するのに対し、 `switch` 文 は一つの変数がどの値かという点のみで処理を分岐します
 
 `case` 句の後に分岐させる場合の定数を書きます
