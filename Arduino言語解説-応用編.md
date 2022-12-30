@@ -21,7 +21,7 @@ digitalWrite(5, 1);
 
 # 定数
 
-定数とは、一度しか代入できない[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#%E5%A4%89%E6%95%B0)のことです
+定数とは、一度しか代入できない[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#%E5%A4%89%E6%95%B0)のことです
 
 例えば7セグメントの点灯パターンなど、プログラム実行中に書き換えることのない変数は、頭に `const` を付けることで、再代入を防ぐことができます
 
@@ -50,7 +50,7 @@ void getNum() {
 
 # 配列
 
-配列は、[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#%E5%A4%89%E6%95%B0)を連続的にしたものと考えてください
+配列は、[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#%E5%A4%89%E6%95%B0)を連続的にしたものと考えてください
 
 変数が電車の一車両、配列が電車全体と思ってください
 
@@ -126,7 +126,7 @@ int two_dim_array[4][5] = {
 
 # for-each文
 
-for-each文は [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#for%E6%96%87) を拡張した構文です
+for-each文は [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#for%E6%96%87) を拡張した構文です
 
 配列の要素をひとつづつ取り出して、その値を処理したいときに使用します
 
@@ -136,7 +136,7 @@ for(<配列の値型> <内部変数名>: <配列名>) {
 }
 ```
 
-通常の [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino%E8%A8%80%E8%AA%9E%E3%81%AE%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A7%8B%E6%96%87#for%E6%96%87) でそのような処理を記述する場合、以下の例のように、配列の長さを事前に知っている必要があります
+通常の [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#for%E6%96%87) でそのような処理を記述する場合、以下の例のように、配列の長さを事前に知っている必要があります
 
 ```c++
 int length = 5;
