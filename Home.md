@@ -23,5 +23,5 @@ Pagesより各ページに移動できます
 
 # ピン番号について
 
-ピン番号は UNO と MEGA で違うのであえてサンプル内で記述しないようにしています
+ピン番号は UNO と MEGA で違うのであえてサンプル内で記述しないようにしています  
 詳しくは[ピン対応表](https://github.com/jinnosukeKato/Monokon/wiki/%E3%83%94%E3%83%B3%E5%AF%BE%E5%BF%9C%E8%A1%A8)を参照してください
