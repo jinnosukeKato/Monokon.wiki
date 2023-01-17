@@ -12,11 +12,11 @@ Pagesより各ページに移動できます
 
 # 目次
 
-1. [ものコン(電子回路組立部門)とは](https://github.com/jinnosukeKato/Monokon/wiki/ものコン(電子回路組立部門)とは)
-2. [使用するハードウェアの説明](https://github.com/jinnosukeKato/Monokon/wiki/使用するハードウェアの説明)
-3. [パーツについて](https://github.com/jinnosukeKato/Monokon/wiki/パーツについて)
-4. [Arduino言語解説 基礎編](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編)
-5. [Arduino言語解説 応用編](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-応用編)
+1. [ものコン(電子回路組立部門)とは](ものコン(電子回路組立部門)とは)
+2. [使用するハードウェアの説明](使用するハードウェアの説明)
+3. [パーツについて](パーツについて)
+4. [Arduino言語解説 基礎編](Arduino言語解説-基礎編)
+5. [Arduino言語解説 応用編](Arduino言語解説-応用編)
 
 以上の順番で読みながら、問題を解いていくとよいかと思います  
 また必要に応じてその他のページも読んでください

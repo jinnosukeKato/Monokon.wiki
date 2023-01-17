@@ -4,7 +4,7 @@
 
 この関数はプログラムが実行されたあとに**一度だけ**呼び出されます
 
-この関数の中には [`pinMode`](https://github.com/jinnosukeKato/Monokon/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E9%96%A2%E6%95%B0#pinmode) 
+この関数の中には [`pinMode`](よく使う関数#pinmode) 
 など最初に一度だけ行えばよい処理を記述します
 
 ## サンプルコード
@@ -20,7 +20,7 @@ void setup() {
 # [loop()](https://www.arduino.cc/reference/en/language/structure/sketch/loop/)
 
 この関数は 
-[`setup()`](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#setup) 
+[`setup()`](Arduino言語解説-基礎編#setup) 
 が呼び出された後に名前の通り**繰り返し**実行されます
 
 プログラムの主な処理内容はこの関数の中に記述します
@@ -161,7 +161,7 @@ a = ++b; // a = 2, b = 2
 
 二つの値を**比較**することができる演算子です
 
-主に [if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#if%E6%96%87)
+主に [if文](Arduino言語解説-基礎編#if文)
 で使用します
 
 | 比較演算子 | 例     | 意味             | 
@@ -240,9 +240,9 @@ if (!(a < b)) {
 
 与えられた変数がどの値かによって処理を変える文です
 
-[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#if%E6%96%87) 
+[if文](Arduino言語解説-基礎編#if文) 
 と違う点は、 
-[if文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#if%E6%96%87) 
+[if文](Arduino言語解説-基礎編#if文) 
 は条件で分岐するのに対し、 `switch` 文 は一つの変数がどの値かという点のみで処理を分岐します
 
 `case` 句の後に分岐させる場合の定数を書きます

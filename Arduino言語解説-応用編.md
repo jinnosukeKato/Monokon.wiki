@@ -5,7 +5,7 @@
 Arduino言語という表記でこのwikiでは統一していますが、Arduino言語の実態はC++言語です
 
 Arduino IDEでプログラムをビルドすると、自動的に `Arduino.h` というヘッダファイルとリンクが行われます  
-この `Arduino.h` はArduinoを操作するための基本的なライブラリとなっていて、普段使う[digitalWrite](https://github.com/jinnosukeKato/Monokon/wiki/%E3%82%88%E3%81%8F%E4%BD%BF%E3%81%86%E9%96%A2%E6%95%B0#digitalwrite)のような関数、`HIGH` 、`LOW` などの定数はこのライブラリに記述されています
+この `Arduino.h` はArduinoを操作するための基本的なライブラリとなっていて、普段使う[digitalWrite](よく使う関数#digitalwrite)のような関数、`HIGH` 、`LOW` などの定数はこのライブラリに記述されています
 
 # HIGH, LOWの書き換え
 
@@ -21,7 +21,7 @@ digitalWrite(5, 1);
 
 # 定数
 
-定数とは、一度しか代入できない[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#%E5%A4%89%E6%95%B0)のことです
+定数とは、一度しか代入できない[変数](Arduino言語解説-基礎編#変数)のことです
 
 例えば7セグメントの点灯パターンなど、プログラム実行中に書き換えることのない変数は、頭に `const` を付けることで、再代入を防ぐことができます
 
@@ -50,7 +50,7 @@ void getNum() {
 
 # 配列
 
-配列は、[変数](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#%E5%A4%89%E6%95%B0)を連続的にしたものと考えてください
+配列は、[変数](Arduino言語解説-基礎編#変数)を連続的にしたものと考えてください
 
 変数が電車の一車両、配列が電車全体と思ってください
 
@@ -122,11 +122,11 @@ int two_dim_array[4][5] = {
 };
 ```
 
-二次元配列は [7セグメント](https://github.com/jinnosukeKato/Monokon/wiki/%E3%83%91%E3%83%BC%E3%83%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#7%E3%82%BB%E3%82%B0%E3%83%A1%E3%83%B3%E3%83%88) や、 [ステッピングモーター](https://github.com/jinnosukeKato/Monokon/wiki/%E3%83%91%E3%83%BC%E3%83%84%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6#%E3%82%B9%E3%83%86%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E3%83%A2%E3%83%BC%E3%82%BF%E3%83%BC) の表示・回転パターンを表現するためによく使用します
+二次元配列は [7セグメント](パーツについて#7セグメント) や、 [ステッピングモーター](パーツについて#ステッピングモーター) の表示・回転パターンを表現するためによく使用します
 
 # for-each文
 
-for-each文は [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#for%E6%96%87) を拡張した構文です
+for-each文は [for文](Arduino言語解説-基礎編#for文) を拡張した構文です
 
 配列の要素をひとつづつ取り出して、その値を処理したいときに使用します
 
@@ -136,7 +136,7 @@ for(配列の値型 内部変数名: 配列名) {
 }
 ```
 
-通常の [for文](https://github.com/jinnosukeKato/Monokon/wiki/Arduino言語解説-基礎編#for%E6%96%87) でそのような処理を記述する場合、以下の例のように、配列の長さを事前に知っている必要があります
+通常の [for文](Arduino言語解説-基礎編#for文) でそのような処理を記述する場合、以下の例のように、配列の長さを事前に知っている必要があります
 
 ```c++
 int length = 5;
