@@ -31,3 +31,8 @@ Pagesより各ページに移動できます
 # このWIKIのリポジトリ
 
 https://github.com/jinnosukeKato/Monokon
+
+
+# 加筆修正
+
+このWIKIで何か間違っていたり、加筆してほしい部分があれば連絡してさい
