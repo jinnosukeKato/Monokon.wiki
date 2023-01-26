@@ -163,3 +163,17 @@ for(int i: array) {
     noTone(4);
 }
 ```
+
+# クロックのタイミング
+
+ステッピングモーター、DCモーターの信号入力部にはトランジスタアレイ([TD62783APG](https://toshiba.semicon-storage.com/jp/semiconductor/product/linear-ics/transistor-arrays/detail.TD62783APG.html))が使用されている
+
+そのため、電圧が印加された瞬間に信号が流れる
+
+```c++
+digitalWrite(5, 1); // ここの時点で信号が流れる
+delay(5);
+digitalWrite(5, 0);
+```
+
+これを利用すると、ステッピングモーターなどのクロックの待ち時間の間に7セグメントを動作させることができ、7セグメントのちらつきや輝度の低下を防ぐことができます
