@@ -166,9 +166,9 @@ for(int i: array) {
 
 # クロックのタイミング
 
-ステッピングモーター、DCモーターの信号入力部にはトランジスタアレイ([TD62783APG](https://toshiba.semicon-storage.com/jp/semiconductor/product/linear-ics/transistor-arrays/detail.TD62783APG.html))が使用されている
+ステッピングモーター、DCモーターの信号入力部にはトランジスタアレイ([TD62783APG](https://toshiba.semicon-storage.com/jp/semiconductor/product/linear-ics/transistor-arrays/detail.TD62783APG.html))が使用されています
 
-そのため、電圧が印加された瞬間に信号が流れる
+そのため、電圧が印加された瞬間に信号が流れます
 
 ```c++
 digitalWrite(5, 1); // ここの時点で信号が流れる
